@@ -70,19 +70,6 @@ const imagensouroecachaca = [
 './ouroecachaca/pagina12.jpg'
 ];
 
-const imagensthebunker = [
-'./the-bunker/pagina (1).jpg',
-'./the-bunker/pagina (2).jpg',
-'./the-bunker/pagina (3).jpg',
-'./the-bunker/pagina (4).jpg',
-'./the-bunker/pagina (5).jpg',
-'./the-bunker/pagina (6).jpg',
-'./the-bunker/pagina (7).jpg',
-'./the-bunker/pagina (8).jpg',
-'./the-bunker/pagina (9).jpg',
-'./the-bunker/pagina (10).jpg'
-];
-
 const imagensantro = [
 './Antro/1.png',
 './Antro/2.png',
@@ -110,7 +97,19 @@ return (
                 </article>
 
                 <article>
-                <div className="project-heading"><span className="project-number">01</span><div><p className="eyebrow">GOVTECH / UX / IMPACTO SOCIAL</p><h2>Mapeia</h2></div><span aria-hidden="true">→</span></div>
+                <div className="project-heading"><span className="project-number">01</span><div><p className="eyebrow">FULL STACK / EDUCAÇÃO</p><h2>Sistema de Matrículas</h2></div><span aria-hidden="true">→</span></div>
+                <p>Sistema de matrícula acadêmica desenvolvido para o teste prático da Seleção nº 5/2026. Permite consultar ofertas de disciplinas e turmas, montar uma grade semanal, realizar matrículas, identificar conflitos de horários, acompanhar listas de espera e visualizar o progresso curricular.</p>
+                <p>O projeto utiliza React, TypeScript e Vite na interface, Node.js e Express na API, além de SQLite e Prisma para persistência de dados. A área administrativa da secretaria está em desenvolvimento em uma branch separada.</p>
+                <p><strong>GitHub:</strong>{' '}<a href="https://github.com/marialportela10/Sistema-de-Matriculas" target="_blank" rel="noopener noreferrer">github.com/marialportela10/Sistema-de-Matriculas</a></p>
+                </article>
+
+                <article>
+                <div className="project-heading"><span className="project-number">02</span><div><p className="eyebrow">HEALTHTECH / UX / DESENVOLVIMENTO WEB</p><h2>Clínica Digital — Cadastro e Identidade</h2></div><span aria-hidden="true">→</span></div>
+                <p>Desenvolvimento da interface de cadastro de usuários do Módulo de Cadastro e Identidade da Clínica Digital, em parceria com o NUTES. O projeto considera as particularidades dos diferentes perfis de usuários em um sistema de saúde, com foco na acessibilidade e na experiência do usuário.</p>
+                </article>
+
+                <article>
+                <div className="project-heading"><span className="project-number">03</span><div><p className="eyebrow">GOVTECH / UX / IMPACTO SOCIAL</p><h2>Mapeia</h2></div><span aria-hidden="true">→</span></div>
                 <Carrossel imagens={imagensmapeia} titulo="Mapeia" />
                 <p>
                     Desenvolvido como projeto da disciplina de Concepção de Artefatos digitais, o Mapeia é uma plataforma GovTech baseada em um mapa colaborativo que funciona como um sensor territorial em tempo real. Conecta o monitoramento de field via crowdsourcing (realizado por cidadãos e movimentos sociais de base) à inteligência de dados públicos para identificar e georreferenciar casarões históricos ociosos e degradados no Centro do Recife.
@@ -127,7 +126,7 @@ return (
                 </article>
 
                 <article>
-                <div className="project-heading"><span className="project-number">02</span><div><p className="eyebrow">PYTHON / PYGAME / GAME DESIGN</p><h2>Ouro e Cachaça</h2></div><span aria-hidden="true">→</span></div>
+                <div className="project-heading"><span className="project-number">04</span><div><p className="eyebrow">PYTHON / PYGAME / GAME DESIGN</p><h2>Ouro e Cachaça</h2></div><span aria-hidden="true">→</span></div>
                 <Carrossel imagens={imagensouroecachaca} titulo="Ouro e Cachaça" />
                 <p>
                     Desenvolvido como projeto da disciplina Introdução à Programação com o objetivo de botar em prática os conhecimentos aprendidos em sala, sendo desenvolvido inteiramente em Python, utilizando a biblioteca Pygame. O jogo mistura os gêneros de TCG, roguelike deckbuilder e terror psicológico para apresentar o lado sombrio do folclore brasileiro.
@@ -143,21 +142,7 @@ return (
                 
 
                 <article>
-                <div className="project-heading"><span className="project-number">03</span><div><p className="eyebrow">JOGOS / TERROR / EXPERIÊNCIA 2D</p><h2>The Bunker</h2></div><span aria-hidden="true">→</span></div>
-                <Carrossel imagens={imagensthebunker} titulo="The Bunker" />
-                <p>
-                    Desenvolvido para o processo seletivo da Liga Acadêmica de Jogos Eletrônicos (LAJE), The Bunker é uma experiência 2D single-player de terror psicológico e stealth. Na pele do personagem Damião, o jogador tem o objetivo de escapar de uma clínica macabra e conter o ritual de uma seita obscura. Através de uma interface 2D focada na exploração de cenários, o protótipo permite ao jogador coletar registros para desvendar a história, encontrar rotas de fuga e improvisar recursos e armas com itens do ambiente para sobreviver às ameaças.
-                </p>
-                <p>
-                    <strong>Itch.io:</strong>{' '}
-                    <a href="https://vica13.itch.io/the-bunker" target="_blank" rel="noopener noreferrer">
-                    https://vica13.itch.io/the-bunker
-                    </a>
-                </p>
-                </article>
-
-                <article>
-                <div className="project-heading"><span className="project-number">04</span><div><p className="eyebrow">C++ / ORIENTAÇÃO A OBJETOS / AGROECOLOGIA</p><h2>Antro</h2></div><span aria-hidden="true">→</span></div>
+                <div className="project-heading"><span className="project-number">05</span><div><p className="eyebrow">C++ / ORIENTAÇÃO A OBJETOS / AGROECOLOGIA</p><h2>Antro</h2></div><span aria-hidden="true">→</span></div>
                 <Carrossel imagens={imagensantro} titulo="Antro" />
                 <p>
                     Sistema de gestão de encomendas para feiras agroecológicas, pensado para apoiar agricultores familiares na organização de pedidos antecipados e retirada na feira. A proposta substitui processos manuais dispersos em aplicativos de mensagens por um fluxo organizado de catálogo, reserva de produtos, separação e acompanhamento dos pedidos.
